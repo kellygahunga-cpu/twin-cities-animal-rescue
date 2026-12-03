@@ -1,0 +1,1 @@
+Download Animal_Rescue.zip from the Sophia Touchstone 3 instructions. Extract these six files into this assets folder: rescue-pet.jpg, rescue-volunteer.jpg, rescue-pet-spotlight.jpg, rescue-feature-small.jpg, rescue-feature-large.jpg, rescue-message.mp4. The HTML already references them.
