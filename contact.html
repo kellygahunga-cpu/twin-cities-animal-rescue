@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Twin Cities Animal Rescue connects animals with safe homes through adoption, fostering, and volunteering.">
+  <title>Contact | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header>
+  <h1>Twin Cities Animal Rescue</h1>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main-content">
+
+  <section>
+    <h2>Volunteer or Foster Interest Form</h2>
+    <p>Tell us how you would like to help. Fields marked required must be completed.</p>
+    <div id="interest-guidance" class="notice" aria-live="polite">Choose an interest type to see how you can help.</div>
+    <form id="interest-form" action="#" method="post" novalidate>
+      <fieldset>
+        <legend>Your Information</legend>
+        <div class="form-field">
+          <label for="name">Full name (required)</label>
+          <input type="text" id="name" name="name" required minlength="2" maxlength="80" autocomplete="name" aria-describedby="name-error">
+          <small id="name-error" class="field-error" aria-live="polite"></small>
+        </div>
+        <div class="form-field">
+          <label for="email">Email address (required)</label>
+          <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+          <small id="email-error" class="field-error" aria-live="polite"></small>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>How Would You Like to Help?</legend>
+        <div class="form-field">
+          <label for="interest">Interest type (required)</label>
+          <select id="interest" name="interest" required aria-describedby="interest-error">
+            <option value="">Select one</option>
+            <option value="volunteer">Volunteer</option>
+            <option value="foster">Foster</option>
+            <option value="adoption">Adoption information</option>
+          </select>
+          <small id="interest-error" class="field-error" aria-live="polite"></small>
+        </div>
+        <div class="form-field">
+          <label for="availability">Availability (required)</label>
+          <select id="availability" name="availability" required aria-describedby="availability-error">
+            <option value="">Select one</option>
+            <option value="weekdays">Weekdays</option>
+            <option value="weekends">Weekends</option>
+            <option value="evenings">Evenings</option>
+            <option value="flexible">Flexible</option>
+          </select>
+          <small id="availability-error" class="field-error" aria-live="polite"></small>
+        </div>
+        <div class="form-field">
+          <label for="experience">Experience with pets (required)</label>
+          <select id="experience" name="experience" required aria-describedby="experience-error">
+            <option value="">Select one</option>
+            <option value="none">None yet</option>
+            <option value="some">Some experience</option>
+            <option value="lots">Lots of experience</option>
+          </select>
+          <small id="experience-error" class="field-error" aria-live="polite"></small>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Tell Us More</legend>
+        <div class="form-field">
+          <label for="message">Short message (required)</label>
+          <textarea id="message" name="message" rows="5" required minlength="10" maxlength="500" aria-describedby="message-error"></textarea>
+          <small id="message-error" class="field-error" aria-live="polite"></small>
+        </div>
+      </fieldset>
+      <button type="submit">Send My Interest</button>
+    </form>
+    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+    <p><strong>Note:</strong> This demonstration form checks your entries in the browser but is not connected to a submission service. No form submission is sent.</p>
+  </section>
+  <section>
+    <h2>Service Area</h2>
+    <p>We serve Minneapolis, Saint Paul, and the surrounding Twin Cities communities.</p>
+  </section>
+  <section>
+    <h2>Office Hours</h2>
+    <ul>
+      <li>Monday to Friday: 9:00 a.m. to 5:00 p.m.</li>
+      <li>Saturday: 10:00 a.m. to 2:00 p.m.</li>
+      <li>Sunday: Closed</li>
+    </ul>
+  </section>
+
+</main>
+<footer>
+  <p>&copy; 2026 Twin Cities Animal Rescue. All rights reserved.</p>
+  <p><a href="contact.html">Get in touch</a></p>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
