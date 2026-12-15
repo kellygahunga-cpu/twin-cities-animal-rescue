@@ -188,3 +188,89 @@ textarea[aria-invalid="true"] {
   font-weight: 700;
   margin-top: 1rem;
 }
+
+
+/* MOBILE HAMBURGER NAVIGATION */
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* Mobile screens */
+@media screen and (max-width: 699px) {
+
+    header {
+        padding: 1rem;
+    }
+
+    .header-top {
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: clamp(1.2rem, 5vw, 1.6rem);
+        margin: 0;
+        text-align: left;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex-shrink: 0;
+        background: transparent;
+        color: var(--cream);
+        border: 1px solid var(--cream);
+        border-radius: 6px;
+        padding: 5px 10px;
+        font-size: 1.6rem;
+        line-height: 1.2;
+    }
+
+    .menu-toggle:hover {
+        background: var(--peach);
+        color: var(--charcoal);
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        padding-top: 1rem;
+    }
+
+    nav ul.open {
+        display: flex;
+    }
+
+    nav a {
+        display: block;
+        padding: 0.5rem 1rem;
+    }
+}
+
+/* Desktop navigation */
+@media screen and (min-width: 700px) {
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .header-top {
+        display: block;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
